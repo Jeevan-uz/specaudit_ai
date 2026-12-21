@@ -18,7 +18,7 @@ load_dotenv()
 
 # 3. Import your Base, DATABASE_URL, and all models
 from app.database import DATABASE_URL, Base
-from app.models import User
+import app.models
 
 config = context.config
 
